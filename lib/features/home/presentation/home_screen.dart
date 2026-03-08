@@ -8,7 +8,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.purpleAccent.shade400,
+      backgroundColor: const Color(0xff8771B6),
       // appBar: AppBar(
       //   flexibleSpace: ClipRect(
       //     child: BackdropFilter(
